@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /tools/
+Disallow: /docs/
+
+Sitemap: https://ethiclooptech.github.io/sitemap.xml

@@ -1,0 +1,4 @@
+Contact: mailto:ethiclooptech@gmail.com
+Expires: 2027-12-20T05:19:02.092Z
+Preferred-Languages: en
+Canonical: https://ethiclooptech.github.io/.well-known/security.txt
