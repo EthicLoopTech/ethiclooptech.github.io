@@ -22,7 +22,7 @@ window.SITE = {
     formEndpoint: "https://formspree.io/f/xoewkqev",            // Formspree form URL, e.g. "https://formspree.io/f/xxxxxxxx" (see README)
     turnstileSiteKey: "",        // Cloudflare Turnstile SITE key (public). Leave empty to disable.
     gaId: "",                    // Google Analytics 4 id, e.g. "G-XXXXXXXXXX". Loads only after consent.
-    googleVerification: "",      // Google Search Console HTML-tag token (content value only)
+    googleVerification: "Dx4VRs3xtVoP5DFOJgyQsTabvOAUQ-O2ibXq7qDkbbY",      // Google Search Console HTML-tag token (content value only)
     bingVerification: "",        // Bing Webmaster token (optional)
     twitterHandle: ""            // e.g. "@ethiclooptech" (optional)
   },
